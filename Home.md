@@ -5,4 +5,4 @@ Simscape-Vehicle-Templates Wiki Page
 The Simscape Vehicle Templates are supported from MATLAB R2018b and higher.
 # Maneuvers
 ## How can I select a maneuver?
-The maneuver can be selected using the MATLAB function sm_car_config_maneuver(), or by using the UI
+The maneuver can be selected using the MATLAB function `sm_car_config_maneuver()`, or by using the UI.
